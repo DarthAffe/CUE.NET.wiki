@@ -1,4 +1,4 @@
-The _RainbowGradient_ is one of the default gradients provided by CUE.NET.
+The _RainbowGradient_ is one of the default gradients provided by CUE.NET.  
 It's based on the color gamut of the [HSV-color space](https://en.wikipedia.org/wiki/HSL_and_HSV).  
   
 The _RainbowGradient_ has only two properties. The [hue](https://en.wikipedia.org/wiki/Hue) of the start and end end point.  
