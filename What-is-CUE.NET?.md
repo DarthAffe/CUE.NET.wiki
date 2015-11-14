@@ -2,4 +2,4 @@ CUE.NET is a C#-library build around the Corsair CUE-SDK. It aims to allow the f
 
 Unlike the original C++ SDK provided by Corsair CUE.NET adds a lot of highly abstract features like [Brushes](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-brushes) or [Effects](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-effects) which are straight forward to implement and use.  
 
-CUE.NET is NOT intended to be used without knowledge about C# or programming in general!
+> CUE.NET is NOT intended to be used without knowledge about C# or programming in general!
