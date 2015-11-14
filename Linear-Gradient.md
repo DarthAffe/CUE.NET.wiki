@@ -1,4 +1,4 @@
-The linear gradient is one of the default gradients provided by CUE.NET.  
+The _LinearGradient_ is one of the default gradients provided by CUE.NET.  
 It's based on a set of _GradientStops_. All values are calculated as interpolation between the two _GradientStops_ surrounding the requested point.  
 
 Using the linear gradient is quite easy. Just create a new instance of the _LinearGradient_-class and use an array of _GradientStops_ as constructor-parameter.  
