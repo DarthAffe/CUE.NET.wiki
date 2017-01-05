@@ -2,6 +2,8 @@
 
 > The code-documentation can be found at [http://cue.wyrez.org/](http://cue.wyrez.org/)
 
+**This wiki is really outdated and needs to be updated - take a look at the examples until this is done!**
+
 ### Table of Contents
 1. **Introduction**  
   1.1. [What is CUE.NET?](https://github.com/DarthAffe/CUE.NET/wiki/What-is-CUE.NET%3F)  
