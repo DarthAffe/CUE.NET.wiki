@@ -2,6 +2,7 @@
 1. **Introduction**  
   1.1. [What is CUE.NET?](https://github.com/DarthAffe/CUE.NET/wiki/What-is-CUE.NET%3F)  
   1.2. [What can I do with CUE.NET?](https://github.com/DarthAffe/CUE.NET/wiki/What-can-I-do-with-CUE.NET%3F)  
+  1.3. [Projects using CUE.NET](https://github.com/DarthAffe/CUE.NET/wiki/Projects-using-CUE.NET)
   
 2. **Getting started**  
   2.1. [Adding CUE.NET to a project](https://github.com/DarthAffe/CUE.NET/wiki/Adding-CUE.NET-to-a-project)  
