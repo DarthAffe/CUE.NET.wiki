@@ -2,6 +2,7 @@
 * Create groups of LEDs and control them.
 * Draw arbitrary things on the LEDs (especially useful for keyboard) by using [Brushes](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-brushes) and [Gradients](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-gradients).
 * Add [Effects](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-effects)/animations to your devices.
+* Capture input using the [CUE.NET.Input](https://github.com/DarthAffe/CUE.NET.Input)-Module
 
 ***
 
