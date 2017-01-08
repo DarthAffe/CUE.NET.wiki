@@ -8,7 +8,7 @@
   2.1. [Adding CUE.NET to a project](https://github.com/DarthAffe/CUE.NET/wiki/Adding-CUE.NET-to-a-project)  
   2.2. [Initializing CUE.NET](https://github.com/DarthAffe/CUE.NET/wiki/Initializing-CUE.NET)  
   2.3. [Perform basic lighting](https://github.com/DarthAffe/CUE.NET/wiki/Perform-basic-lighting)  
-  2.4. [Understanding CUE.NET keygroups (keyboard only)](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-keygroups-%28keyboard-only%29)  
+  2.4. [Understanding CUE.NET ledgroups](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-ledgroups)  
 
 3. **Gradients**  
   3.1. [Understanding CUE.NET gradients](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-gradients)  
