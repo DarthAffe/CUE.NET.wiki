@@ -33,3 +33,9 @@ CueSDK.UpdateFrequency = 1f/60f;
 
 > Be aware of the performance impact of high update-rates!   
 > Since the update rate is limited by CUE and the hardware,  you'll most likely not see any improvements by using more then 40 updates per second.
+
+### CorsairColor
+Inside of CUE.NET colors are represented as a own class called [CorsairColor](https://github.com/DarthAffe/CUE.NET/blob/master/Devices/Generic/CorsairColor.cs).   
+This allows colors to be reference and processed in an advanced way. To keep things simple when working with CUE.NET any _CorsairColor_ is implicit convertible to and from System.Drawing.Color.
+> CorsairColors are unlike System.Draw.Colors reference-types. Keep that in mind when modifying a color that might be used multiple times!   
+You can copy any color by simply creating a new one and pass the old as a parameter to the constructor.
