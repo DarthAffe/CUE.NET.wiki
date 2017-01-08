@@ -32,4 +32,4 @@ CueSDK.UpdateFrequency = 1f/60f;
 ```
 
 > Be aware of the performance impact of high update-rates!   
-> Since the update rate is limited by CUE and the hardware,  you'll most likely not see any improvements on using more then 40 updates per second.
+> Since the update rate is limited by CUE and the hardware,  you'll most likely not see any improvements by using more then 40 updates per second.
