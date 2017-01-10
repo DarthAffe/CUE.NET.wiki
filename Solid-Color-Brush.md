@@ -6,4 +6,4 @@ A _SolidColorBrush_ only needs to now about it's color, which is provided as con
 SolidColorBrush solidColorBrush = new SolidColorBrush(Color.White);
 ```
 
-> To make it easier to use the _SolidColorBrush_ you can explicit cast it from any _CorsairColor_ or System.Drawing.Color.
+> To make it easier to use the _SolidColorBrush_, you can explicit cast it from any _CorsairColor_ or System.Drawing.Color.
