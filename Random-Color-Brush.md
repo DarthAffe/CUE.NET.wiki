@@ -1,5 +1,5 @@
 The _RandomColorBrush_ is one of the default brushes provided by CUE.NET.  
-It's returning a random color for every key it's applied on every update.  
+It's returning a random color for every LED it's applied on every update.  
 
 > To be honest this brush is absolutely useless. I will rewrite it as soon as I have a good idea on how to make it customizable.
 
