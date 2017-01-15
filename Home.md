@@ -31,9 +31,9 @@
   4.8. [Implementing an own brush](https://github.com/DarthAffe/CUE.NET/wiki/Implementing-an-own-brush)  
 
 5. **Effects**  
-  5.1 [Understanding CUE.NET effects](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-effects)  
-  5.2 [Flash Effect](https://github.com/DarthAffe/CUE.NET/wiki/Flash-Effect)  
-  5.3 [Move-Gradient Effect](https://github.com/DarthAffe/CUE.NET/wiki/Move-Gradient-Effect)  
-  5.4 [Implementing an own effect](https://github.com/DarthAffe/CUE.NET/wiki/Implementing-an-own-effect)  
+  5.1. [Understanding CUE.NET effects](https://github.com/DarthAffe/CUE.NET/wiki/Understanding-CUE.NET-effects)  
+  5.2. [Flash Effect](https://github.com/DarthAffe/CUE.NET/wiki/Flash-Effect)  
+  5.3. [Move-Gradient Effect](https://github.com/DarthAffe/CUE.NET/wiki/Move-Gradient-Effect)  
+  5.4. [Implementing an own effect](https://github.com/DarthAffe/CUE.NET/wiki/Implementing-an-own-effect)  
 
 6. **Tutorials**  
